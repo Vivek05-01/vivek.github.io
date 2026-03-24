@@ -1,0 +1,171 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f9f9f9;
+    }
+    
+    /* HERO */
+    
+    .project-hero{
+    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("../images/city1.png") center/cover;
+    color:#fff;
+    padding:100px 20px;
+    text-align:center;
+    }
+    
+    .project-hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+    }
+    
+    .price{
+    color:#ff9800;
+    margin:15px 0;
+    }
+    
+    .hero-buttons a{
+    margin:10px;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    }
+    
+    .primary-btn{
+    background:#ff9800;
+    color:#000;
+    }
+    
+    .secondary-btn{
+    border:2px solid #fff;
+    color:#fff;
+    }
+    
+    
+    /* MAIN LAYOUT */
+    
+    .project-container{
+    display:flex;
+    max-width:1200px;
+    margin:50px auto;
+    gap:40px;
+    padding:0 20px;
+    }
+    
+    .project-left{
+    flex:3;
+    }
+    
+    .project-right{
+    flex:1;
+    position:sticky;
+    top:100px;
+    height:fit-content;
+    }
+    
+    
+    /* GALLERY */
+    
+    .gallery img{
+    width:100%;
+    margin-bottom:15px;
+    border-radius:8px;
+    }
+    
+    
+    /* SECTIONS */
+    
+    .section{
+    background:#fff;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:8px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+    }
+    
+    .section h2{
+    margin-bottom:15px;
+    }
+    
+    .section ul{
+    padding-left:20px;
+    line-height:1.8;
+    }
+    
+    
+    /* AMENITIES */
+    
+    .amenities span{
+    display:inline-block;
+    background:#fff3e0;
+    padding:8px 12px;
+    margin:5px;
+    border-radius:20px;
+    color:#ff9800;
+    font-weight:bold;
+    }
+    
+    
+    /* TABLE */
+    
+    table{
+    width:100%;
+    border-collapse:collapse;
+    }
+    
+    th,td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+    }
+    
+    
+    /* BOOKING BOX */
+    
+    .booking-box{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    }
+    
+    .booking-box h3{
+    margin-bottom:10px;
+    }
+    
+    .booking-box input{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    }
+    
+    .booking-box button{
+    width:100%;
+    padding:12px;
+    background:#ff9800;
+    border:none;
+    color:#000;
+    font-weight:bold;
+    border-radius:6px;
+    cursor:pointer;
+    }
+    
+    .booking-box button:hover{
+    background:#ffa726;
+    }
+    
+    
+    /* RESPONSIVE */
+    
+    @media(max-width:900px){
+    .project-container{
+    flex-direction:column;
+    }
+    .project-right{
+    position:relative;
+    top:0;
+    }
+    }
