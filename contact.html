@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us | Assets Square</title>
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+<header>
+  <div class="navbar">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <div class="assets">assets</div>
+      <div class="square">square</div>
+    </div>
+
+    <!-- MENU -->
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+  </div>
+</header>
+<!-- HERO SECTION -->
+
+<section class="contact-hero">
+  <div class="hero-overlay">
+    <h1>Contact Us</h1>
+    <p>Let’s help you find the right investment opportunity</p>
+  </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section">
+
+  <div class="contact-wrapper">
+
+    <!-- LEFT SIDE - INFO -->
+
+    <div class="contact-info">
+
+      <div class="info-card">
+        <h3>📍 Office Address</h3>
+        <p>
+          3rd Floor, 221, 100ft Outer Ring Road,  
+          Banashankari 3rd Stage,  
+          Bengaluru, Karnataka 560085
+        </p>
+      </div>
+
+      <div class="info-card">
+        <h3>📞 Call Us</h3>
+        <p>
+          <a href="tel:8660447007">+91 86604 47007</a>
+        </p>
+      </div>
+
+      <div class="info-card">
+        <h3>✉ Email</h3>
+        <p>info@assetssquare.com</p>
+      </div>
+
+      <div class="info-card">
+        <h3>💬 WhatsApp</h3>
+        <p>
+          <a href="https://wa.me/918660447007" target="_blank">
+            Chat on WhatsApp
+          </a>
+        </p>
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE - FORM -->
+
+    <div class="contact-form">
+
+      <h2>Book Site Visit</h2>
+
+      <form onsubmit="submitForm(event)">
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <input type="email" placeholder="Email Address">
+
+        <select required>
+          <option value="">Select Project</option>
+          <option>Nelamangala</option>
+          <option>Mysore Road</option>
+          <option>Gauribidanur</option>
+        </select>
+
+        <textarea placeholder="Message"></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+
+      </form>
+
+      <p id="form-message"></p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- MAP SECTION -->
+
+<section class="map-section">
+
+  <iframe 
+    src="https://www.google.com/maps?q=Banashankari,Bengaluru&output=embed"
+    width="100%" 
+    height="350" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy">
+  </iframe>
+
+</section>
+
+
+<script>
+
+function submitForm(event) {
+
+  event.preventDefault();
+
+  document.getElementById("form-message").innerText =
+    "Thank you! Our team will contact you shortly.";
+
+}
+
+</script>
+
+</body>
+</html>
